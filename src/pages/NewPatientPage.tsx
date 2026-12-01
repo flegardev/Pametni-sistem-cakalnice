@@ -75,8 +75,8 @@ export const NewPatientPage = () => {
           <span className="eyebrow">Sprejem pacienta</span>
           <h1>Dodaj pacienta</h1>
           <p>
-            Sistem uporablja le številko, začetnice in operativne podatke za
-            obveščanje v čakalnici.
+            V demonstraciji uporabite samo izmišljene podatke. Vnosi se
+            shranijo v tem brskalniku.
           </p>
         </div>
         <div className="preview-ticket">
