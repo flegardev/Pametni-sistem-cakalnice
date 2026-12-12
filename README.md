@@ -1,4 +1,14 @@
-# Pametni Sistem Cakalnice (Smart Waiting Room Management)
+# Smart Waiting Room
+
+A browser-local queue demo with patient-facing displays, counter controls and QR status.
+
+[Local setup](#installation--setup) · [Screenshots](#screenshots) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+The public demo illustrates a queue workflow using browser-local records. Use synthetic data for demonstrations. Check the repository’s deployment and smoke-test instructions before changing persistence or hosting.
+
+Source entry points are organized in `src`, `docs`, `tests`. See [security reporting](SECURITY.md) for sensitive findings.
 
 A browser-based clinic queue demonstration built with React 18, TypeScript, and Vite, featuring TV status displays, consultation desks, and patient QR snapshots.
 
